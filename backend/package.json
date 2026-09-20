@@ -1,0 +1,26 @@
+{
+  "name": "lead-gen-chatbot-backend",
+  "version": "1.0.0",
+  "description": "Backend API and lead-qualification engine for the End-to-End Lead Generation Chatbot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "chatbot",
+    "lead-generation",
+    "express",
+    "crm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

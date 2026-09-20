@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead Gen Chatbot — Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- This is a stand-in for a real marketing site. The chat widget -->
+  <!-- below is fully self-contained and can be embedded on any page -->
+  <!-- by copying the <div id="lgc-widget-root"></div> plus          -->
+  <!-- style.css and app.js.                                         -->
+  <!-- ============================================================ -->
+
+  <main class="demo-page">
+    <header class="demo-header">
+      <h1>Acme SaaS Co.</h1>
+      <p>The imaginary product page this chatbot is embedded on.</p>
+    </header>
+
+    <section class="demo-hero">
+      <h2>Automate your workflow in minutes.</h2>
+      <p>
+        This page simulates a marketing / product site. Click the chat
+        bubble in the bottom-right corner to try the Lead Generation
+        Chatbot end to end.
+      </p>
+    </section>
+  </main>
+
+  <!-- ============================ CHAT WIDGET ============================ -->
+  <div id="lgc-widget-root">
+    <!-- Floating toggle button -->
+    <button id="lgc-toggle-btn" aria-label="Open chat">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+        <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+      </svg>
+    </button>
+
+    <!-- Chat window -->
+    <div id="lgc-chat-window" class="lgc-hidden">
+      <div class="lgc-header">
+        <div class="lgc-header-info">
+          <div class="lgc-avatar">A</div>
+          <div>
+            <div class="lgc-header-title">Ava · Assistant</div>
+            <div class="lgc-header-subtitle"><span class="lgc-status-dot"></span> Online</div>
+          </div>
+        </div>
+        <button id="lgc-close-btn" aria-label="Close chat">&times;</button>
+      </div>
+
+      <div id="lgc-messages" class="lgc-messages"></div>
+
+      <div id="lgc-quick-replies" class="lgc-quick-replies"></div>
+
+      <form id="lgc-input-form" class="lgc-input-form">
+        <input
+          id="lgc-text-input"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+        />
+        <button id="lgc-send-btn" type="submit" aria-label="Send message">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+  <!-- ========================== /CHAT WIDGET ============================ -->
+
+  <script src="app.js"></script>
+</body>
+</html>
