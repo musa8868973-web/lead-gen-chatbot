@@ -327,4 +327,4 @@ and replace that value to re-theme the widget to your brand.
 - Add rate limiting (e.g. `express-rate-limit`) to the `/api/chat/*` routes
   before exposing this publicly.
 - Consider adding CAPTCHA or honeypot fields to the contact-capture step to
-  reduce spam/bot submissions.
+  reduce spam or bot submission.
