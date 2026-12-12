@@ -313,7 +313,7 @@ client of choice (e.g. Mongoose for MongoDB, `pg` for PostgreSQL) —
 ### Restyle the widget
 All widget visuals live in `frontend/style.css`, scoped under
 `#lgc-widget-root`. Colors are centered around `#4f46e5` (indigo) — search
-and replace that value to re-theme the widget to your brand.
+and replace that value to re-theme the widget to your personal brand.
 
 ---
 
